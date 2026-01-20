@@ -1,0 +1,20 @@
+git init # Инициализация нового репозитория
+git config --global user.name "Имя"  # Настройка имени пользователя
+git config --global user.email "email@example.com"  # Настройка email
+git add . # Добавление всех измененных файлов
+git status # Просмотр статуса файлов
+git commit -m "Сообщение" # Создание коммита с сообщением
+git log --oneline # Краткая история коммитов
+git branch # Список локальных веток
+git remote add origin <url> # Добавление удаленного репозитория
+git remote -v # Просмотр удаленных репозиториев
+git push -u origin <ветка> # Первая отправка ветки на сервер
+git push  # Отправка изменений
+# Создание проекта с нуля
+mkdir git-practice-Belyaev
+cd git-practice-Belyaev
+git init
+#команды для гитка к примеру
+git remote add origin https://github.com/VladimirBelyaev01/git-practice-Belyaev.git
+git push -u origin master (ошибка!! у меня была ветка master)
+# Отправка ветки на сервер git push -u origin feature/add-program
